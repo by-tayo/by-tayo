@@ -18,7 +18,7 @@ bytayo@github:~$ cat about.txt
                 CompTIA Security+
                 PCEP-30-01, Python Institute (OpenEDG)
                 Currently studying for Network+
-! Seeking       Full-time cybersecurity roles, such as Cybersecurity Analyst
+! Seeking       Full-time cybersecurity roles, such as Cybersecurity Analyst and Security Engineer
 + Interests     AI, Cybersecurity, Finance, Software
   Hobbies       Basketball, Muay Thai, Reading, Weightlifting
 ```

@@ -42,6 +42,13 @@ bytayo@github:~$ cat about.txt
 
 </div>
 
+**Current focus: medium problems only**, mainly in JavaScript and Python, with some SQL.
+
+| # | Medium problem | Language | Solution |
+| --- | --- | --- | --- |
+| 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | JavaScript | [View](leetcode/medium/javascript/0319-bulb-switcher.js) |
+| 2618 | [Check if Object Instance of Class](https://leetcode.com/problems/check-if-object-instance-of-class/) | JavaScript | [View](leetcode/medium/javascript/2618-check-if-object-instance-of-class.js) |
+
 ### 🛠️ Stack
 
 <div align="center">

@@ -38,6 +38,10 @@ bytayo@github:~$ cat about.txt
 
 <div align="center">
 
+[![LeetCode](https://img.shields.io/badge/LeetCode-Coding%20medium%20problems%20in%20Python%2C%20JavaScript%2C%20and%20SQL-111827?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=111827)](https://leetcode.com/u/tortiz)
+
+<div align="center">
+
 [![LeetCode Stats](https://leetcard.jacoblin.cool/tortiz?theme=light,dark&ext=heatmap)](https://leetcode.com/u/tortiz)
 
 </div>

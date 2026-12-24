@@ -42,7 +42,13 @@ bytayo@github:~$ cat about.txt
 
 </div>
 
-**Current focus: medium problems only**, mainly in JavaScript and Python, with some SQL.
+<div align="center">
+
+<a href="https://leetcode.com/u/tortiz"><img src="leetcode/badges/medium-problems.svg" alt="LeetCode: medium problems to improve my coding skills" /></a>
+
+<img src="leetcode/badges/prior-experience.svg" alt="Prior experience: JavaScript, Python, and SQL" />
+
+</div>
 
 | # | Medium problem | Language | Solution |
 | --- | --- | --- | --- |
